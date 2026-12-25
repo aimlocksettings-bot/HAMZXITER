@@ -1,0 +1,37 @@
+{
+ "products": [
+  {
+   "nama": "SensXync",
+   "tag": "Android",
+   "deskripsi": "Module Android untuk mengatur konfigurasi telepon Anda.",
+   "poin": [
+    "Khusus Android",
+    "Pemasangan via Brevent",
+    "Android 11+"
+   ],
+   "gambar": "sensxync",
+   "paket": [
+    [
+     "Lite 30%",
+     25000
+    ],
+    [
+     "Flux 50%",
+     45000
+    ],
+    [
+     "Aether 70%",
+     65000
+    ],
+    [
+     "Vortex 85%",
+     75000
+    ],
+    [
+     "Matrix 100%",
+     89000
+    ]
+   ]
+  }
+ ]
+}
